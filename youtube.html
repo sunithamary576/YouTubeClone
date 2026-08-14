@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Youtube Clone
+        </title>
+        <style>
+            .thumbnail{
+                width:300px;
+                display: block;
+            }
+
+            .searchbar{
+                display: block;
+                font-size: 10px;
+                font-family: Arial;
+            }
+
+            p{
+                font-family: Arial;
+                margin-top: 0;
+                margin-bottom: 0;
+            }
+
+            .title{
+                width: 200px;
+                font-size: 15px;
+                font-weight: 700;
+                line-height: 20px;
+                margin-bottom: 12px;
+            }
+
+            .author,
+            .stats{
+                color: rgb(96, 96,96);
+                font-size: 12px;
+            }
+
+            .author{
+                margin-bottom: 3px;
+            }
+
+            .preview{
+                width: 300px;
+                display: inline-block;
+                vertical-align: top;
+                margin-right: 15px;
+            }
+
+            .profile{
+                width: 50px;
+                display: inline-block;
+                vertical-align: top;
+            }
+
+            .channel{
+                width: 40px;
+                border-radius: 50px;
+            }
+
+            .info{
+                display: inline-block;
+                width:200px
+            }
+
+            .thumbnail-row{
+                margin-bottom: 12px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div>
+            <input class="searchbar" type="textbox" placeholder="Search">
+        </div>
+
+        <div class="preview">
+            <div class="thumbnail-row">
+                <img class="thumbnail" src="thumbnails/thumbnail-1.webp">
+            </div>
+            <div class="profile">
+             <img class="channel" src="channels/channel-1.jpeg">
+            </div>
+            <div class="info">
+            <p class="title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+            </p> 
+            <p class="author">Marques Brownlee</p>
+            <p class="stats">3.4M views &#183 6 months ago</p>
+            </div>
+        </div>
+
+        <div class="preview">
+            <div class="thumbnail-row">
+             <img class="thumbnail" src="thumbnails/thumbnail-2.webp"> 
+            </div>
+            <div class="profile">
+             <img class="channel" src="channels/channel-2.jpeg">               
+            </div>
+            <div class="info">
+            <p class="title">
+                Try Not To Laugh Challenge #9
+           </p> 
+           <p class="author">Markiplier</p>
+           <p class="stats">19M views &#183 4 years ago</p>
+            </div>
+        </div>
+    </body>
+</html>
